@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="da">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MC-kort – Tilfældig</title>
+  <meta name="description" content="Tilfældig motorcykel med specifikationer fra Wikidata og billede fra Wikimedia Commons"/>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <h1 class="brand">MC‑kort</h1>
+      <button id="btnNew" class="btn">NY MOTORCYKEL</button>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="card" class="card">
+      <div class="card-img" id="imgWrap"><div class="ph">Henter…</div></div>
+      <div class="card-body">
+        <h2 id="title" class="card-title">&nbsp;</h2>
+        <div class="badges" id="badges"></div>
+        <div class="attr" id="attr"></div>
+        <div class="source">Kilder: Wikidata (specs); Wikimedia Commons (billede)</div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
